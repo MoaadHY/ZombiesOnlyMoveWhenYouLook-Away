@@ -1,0 +1,17 @@
+# Logs, dumps, and packaged archives
+*.log
+*.zip
+il2cpp_dump*.json
+re2_fw_config.txt
+reframework/data/
+
+# Local test and deploy helpers
+*.local.*
+*_probe.lua
+deploy.ps1
+HANDOFF.md
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
